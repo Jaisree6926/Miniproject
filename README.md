@@ -1,4 +1,4 @@
-# EMS-PV-Battery-LP – Smart Grid Energy Management Using Linear Programming
+# An Adaptive Framework for Real-Time Energy Management and Optimization in Renewable-Integrated Smart Grids for Sustainable and Efficient Energy Utilization
 
 ## Title of the Project
 
